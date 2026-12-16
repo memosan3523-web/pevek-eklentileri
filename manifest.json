@@ -1,0 +1,29 @@
+{
+  "name": "Pêvek Eklentilerim",
+  "version": "2026.12.16",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "memosan3523-web",
+  "scrapers": [
+    {
+      "id": "asyaanimelerimemosan",
+      "name": "Asya Animeleri memosan",
+      "description": "asyaanimeleri.top — Pêvek ile üretildi",
+      "version": "12.0.6",
+      "author": "memosan3523-web",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/asyaanimelerimemosan.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
