@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
-        "fileHash": "sha256-d0acd40df7c6e1f03f329585b88e19eb204c44f1b81976da496f709d5876da27",
+        "fileHash": "sha256-2dc60cfe56f32eee23f9c39a5ef4b5cdb4e7ceddc4e212b2ad9cf39eacd63a3d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/memosan3523-web/pevek-eklentileri",
-        "fileSize": 331454,
+        "fileSize": 331487,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -13,7 +13,7 @@
         "tvTypes": [
             "Anime"
         ],
-        "version": 28005,
+        "version": 28006,
         "internalName": "Memosan",
         "description": "Memosan (asyaanimeleri.top) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/memosan3523-web/pevek-eklentileri/builds/Memosan.cs3",
