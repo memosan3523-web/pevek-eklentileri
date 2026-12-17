@@ -1,6 +1,6 @@
 # Pêvek Eklentilerim
 
-Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri
+Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır
 
 ## CloudStream
 Depo adresi: `https://raw.githubusercontent.com/memosan3523-web/pevek-eklentileri/builds/repo.json`

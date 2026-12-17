@@ -1,14 +1,14 @@
 {
   "name": "Pêvek Eklentilerim",
-  "version": "2026.12.16",
-  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "version": "2026.12.17",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "memosan3523-web",
   "scrapers": [
     {
       "id": "asyaanimelerimemosan",
       "name": "Asya Animeleri memosan",
-      "description": "asyaanimeleri.top — Pêvek ile üretildi",
-      "version": "12.0.6",
+      "description": "asyaanimeleri.top — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.8",
       "author": "memosan3523-web",
       "supportedTypes": [
         "tv"
