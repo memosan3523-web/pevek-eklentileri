@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
-        "fileHash": "sha256-dbd31990d6cec9a4209376525f97ad1964f0528524dcc687e37dc104df288f67",
+        "fileHash": "sha256-69d6cdbcdf170db26b8266f17afd7e5d248229ce46a58ca7cb714b1677e44e92",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/memosan3523-web/pevek-eklentileri",
-        "fileSize": 132947,
+        "fileSize": 331771,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -13,9 +13,9 @@
         "tvTypes": [
             "Anime"
         ],
-        "version": 12006,
+        "version": 28010,
         "internalName": "AsyaAnimeleriMemosan",
-        "description": "Asya Animeleri memosan (asyaanimeleri.top) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Asya Animeleri memosan (asyaanimeleri.top) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/memosan3523-web/pevek-eklentileri/builds/AsyaAnimeleriMemosan.cs3",
         "name": "AsyaAnimeleriMemosan"
     }
