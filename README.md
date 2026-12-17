@@ -10,6 +10,5 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/memosan3523-we
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/memosan3523-web/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **Asya Animeleri memosan** — https://asyaanimeleri.top
 - **Memosan** — https://asyaanimeleri.top
 

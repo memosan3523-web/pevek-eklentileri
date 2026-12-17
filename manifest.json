@@ -5,27 +5,6 @@
   "author": "memosan3523-web",
   "scrapers": [
     {
-      "id": "asyaanimelerimemosan",
-      "name": "Asya Animeleri memosan",
-      "description": "asyaanimeleri.top — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.10",
-      "author": "memosan3523-web",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/asyaanimelerimemosan.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "memosan",
       "name": "Memosan",
       "description": "asyaanimeleri.top — Pêvek ile üretildi · Pêvek ile yapılmıştır",

@@ -1,12 +1,11 @@
 {
-  "builtAt": "2026-12-17T17:27:23.333Z",
+  "builtAt": "2026-12-17T17:28:01.612Z",
   "repo": "memosan3523-web/pevek-eklentileri",
-  "sites": 2,
+  "sites": 1,
   "bundles": 0,
   "cloudstreamModules": [
-    "AsyaAnimeleriMemosan",
     "Memosan"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 1,
   "errors": []
 }
