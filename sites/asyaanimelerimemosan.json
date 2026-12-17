@@ -4,9 +4,9 @@
   "name": "Asya Animeleri memosan",
   "mainUrl": "https://asyaanimeleri.top",
   "lang": "tr",
-  "types": ["TvSeries"],
+  "types": ["Anime"],
   "iconUrl": "",
-  "version": 8,
+  "version": 10,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
