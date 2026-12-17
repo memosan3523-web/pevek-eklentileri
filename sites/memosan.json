@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Anime"],
   "iconUrl": "",
-  "version": 5,
+  "version": 6,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -25,8 +25,8 @@
   "mainPage": [
     {
       "name": "Son Eklenenler",
-      "url": "{mainUrl}/page/{page}/",
-      "item": null
+      "url": "{mainUrl}/",
+      "item": "div.bixbox:has(h3:contains(Son Eklenenler)) div.listupd article"
     },
     {
       "name": "AZ Liste",
