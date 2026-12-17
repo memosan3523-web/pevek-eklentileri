@@ -11,4 +11,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/memosan352
 
 ## Siteler
 - **Asya Animeleri memosan** — https://asyaanimeleri.top
+- **Memosan** — https://asyaanimeleri.top
 
